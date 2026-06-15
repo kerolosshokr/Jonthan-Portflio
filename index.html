@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#hero">JA<span>.dev</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+  <div class="hero-scan"></div>
+  <div class="container">
+    <div class="hero-badge">Available for Opportunities</div>
+    <h1 class="hero-name">
+      <span class="line1">Jonathan</span>
+      <span class="line2">Atef</span>
+    </h1>
+    <p class="hero-title">Cybersecurity Specialist &amp; Instructor</p>
+    <p class="hero-tagline">
+      Securing digital infrastructures and shaping the next generation of defenders.
+      <strong>SOC analyst, ethical hacker, and educator</strong> — bridging the gap between complex security concepts and real-world resilience.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary"><span>Contact Me</span></a>
+      <a href="mailto:j0onathan.mores@gmail.com" class="btn-secondary">Download CV</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">150+</div>
+        <div class="stat-label">Trainees Mentored</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Courses Designed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">98%</div>
+        <div class="stat-label">NTI Final Score</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">7+</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative hex SVG -->
+  <div class="hero-visual">
+    <svg class="hex-grid" viewBox="0 0 360 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <!-- Hexagons grid pattern -->
+      <g opacity="0.4" filter="url(#glow)">
+        <polygon points="80,20 110,37 110,71 80,88 50,71 50,37" stroke="#d4f700" stroke-width="0.8" fill="rgba(212,247,0,0.04)"/>
+        <polygon points="140,20 170,37 170,71 140,88 110,71 110,37" stroke="#a8c900" stroke-width="0.8" fill="rgba(168,201,0,0.04)"/>
+        <polygon points="200,20 230,37 230,71 200,88 170,71 170,37" stroke="#d4f700" stroke-width="0.5" fill="none"/>
+        <polygon points="260,20 290,37 290,71 260,88 230,71 230,37" stroke="#d4f700" stroke-width="0.5" fill="none"/>
+        <polygon points="110,71 140,88 140,122 110,139 80,122 80,88" stroke="#d4f700" stroke-width="1.2" fill="rgba(212,247,0,0.07)"/>
+        <polygon points="170,71 200,88 200,122 170,139 140,122 140,88" stroke="#a8c900" stroke-width="0.8" fill="rgba(168,201,0,0.06)"/>
+        <polygon points="230,71 260,88 260,122 230,139 200,122 200,88" stroke="#d4f700" stroke-width="0.5" fill="none"/>
+        <polygon points="80,122 110,139 110,173 80,190 50,173 50,139" stroke="#f0ff60" stroke-width="1.5" fill="rgba(240,255,96,0.05)"/>
+        <polygon points="140,122 170,139 170,173 140,190 110,173 110,139" stroke="#d4f700" stroke-width="0.8" fill="rgba(212,247,0,0.05)"/>
+        <polygon points="200,122 230,139 230,173 200,190 170,173 170,139" stroke="#a8c900" stroke-width="1" fill="rgba(168,201,0,0.05)"/>
+        <polygon points="260,122 290,139 290,173 260,190 230,173 230,139" stroke="#d4f700" stroke-width="0.5" fill="none"/>
+        <polygon points="110,173 140,190 140,224 110,241 80,224 80,190" stroke="#d4f700" stroke-width="0.8" fill="rgba(212,247,0,0.04)"/>
+        <polygon points="170,173 200,190 200,224 170,241 140,224 140,190" stroke="#f0ff60" stroke-width="1.2" fill="rgba(240,255,96,0.04)"/>
+        <polygon points="230,173 260,190 260,224 230,241 200,224 200,190" stroke="#d4f700" stroke-width="0.8" fill="rgba(212,247,0,0.03)"/>
+        <polygon points="80,224 110,241 110,275 80,292 50,275 50,241" stroke="#d4f700" stroke-width="0.5" fill="none"/>
+        <polygon points="140,224 170,241 170,275 140,292 110,275 110,241" stroke="#a8c900" stroke-width="0.8" fill="rgba(168,201,0,0.04)"/>
+        <polygon points="200,224 230,241 230,275 200,292 170,275 170,241" stroke="#d4f700" stroke-width="1" fill="rgba(212,247,0,0.06)"/>
+        <polygon points="260,224 290,241 290,275 260,292 230,275 230,241" stroke="#f0ff60" stroke-width="0.8" fill="rgba(240,255,96,0.03)"/>
+      </g>
+      <!-- Center glowing hex -->
+      <polygon points="170,139 200,156 200,190 170,207 140,190 140,156" stroke="#d4f700" stroke-width="2" fill="rgba(212,247,0,0.12)" filter="url(#glow)"/>
+      <text x="170" y="178" text-anchor="middle" font-family="Space Mono" font-size="11" fill="#d4f700" opacity="0.9">SECURE</text>
+      <!-- Connecting lines -->
+      <line x1="170" y1="88" x2="170" y2="139" stroke="#d4f700" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="110" y1="139" x2="80" y2="122" stroke="#f0ff60" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.5"/>
+      <line x1="230" y1="139" x2="260" y2="122" stroke="#a8c900" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.5"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">01 — About</div>
+      <h2 class="section-title">The Mind Behind <span>the Shield</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-avatar-wrap fade-in">
+        <div class="about-avatar">JA</div>
+        <div class="about-avatar-deco"></div>
+        <div class="about-avatar-deco2"></div>
+      </div>
+      <div class="about-text fade-in fade-in-delay-1">
+        <p>I'm a <strong>Cybersecurity Specialist</strong> based in Hurghada, Egypt, with deep roots in both offensive and defensive security. My work spans Security Operations, hands-on ethical hacking, and immersive cybersecurity education — where I've had the privilege of mentoring over <strong>150 trainees</strong> across national camps and digital academies.</p>
+        <p>As <strong>Head of Cybersecurity at Google Developer Groups on Camps</strong>, I led full cybersecurity tracks, coordinated instructor teams, and designed curricula that have directly helped participants pursue industry certifications like CompTIA Security+. I believe the best defense begins with a well-trained community.</p>
+        <p>My technical foundation covers the full spectrum — from <strong>penetration testing and vulnerability assessment</strong> to SIEM operations, malware analysis, and secure network architecture. I've put this into practice at the National Telecommunication Institute, achieving a <strong>98% final score</strong> in their 120-hour Network Security program.</p>
+        <p>I combine technical depth with a gift for communication — making complex security concepts accessible, actionable, and memorable for learners and teams at every level.</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><div class="highlight-icon">▸</div><div>SOC Operations &amp; Threat Intelligence</div></div>
+          <div class="highlight-item"><div class="highlight-icon">▸</div><div>Offensive Security &amp; Red Teaming</div></div>
+          <div class="highlight-item"><div class="highlight-icon">▸</div><div>Cybersecurity Education &amp; Mentoring</div></div>
+          <div class="highlight-item"><div class="highlight-icon">▸</div><div>Network Security Engineering</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">02 — Skills</div>
+      <h2 class="section-title">Technical <span>Arsenal</span></h2>
+    </div>
+    <div class="skills-categories">
+      <div class="skills-cat fade-in">
+        <div class="skills-cat-label">Programming Languages</div>
+        <div class="skills-tags">
+          <span class="skill-tag accent">Python</span>
+          <span class="skill-tag accent">JavaScript</span>
+          <span class="skill-tag accent">Java</span>
+          <span class="skill-tag accent">C++</span>
+          <span class="skill-tag accent">SQL</span>
+          <span class="skill-tag accent">HTML / CSS</span>
+          <span class="skill-tag accent">Scratch</span>
+        </div>
+      </div>
+      <div class="skills-cat fade-in fade-in-delay-1">
+        <div class="skills-cat-label">Security Tools</div>
+        <div class="skills-tags">
+          <span class="skill-tag">Nmap</span>
+          <span class="skill-tag">Burp Suite</span>
+          <span class="skill-tag">Wireshark</span>
+          <span class="skill-tag">Metasploit</span>
+          <span class="skill-tag">SQLMap</span>
+          <span class="skill-tag">Tcpdump</span>
+          <span class="skill-tag">Suricata</span>
+          <span class="skill-tag">Snort</span>
+          <span class="skill-tag">Zeek</span>
+          <span class="skill-tag">Splunk</span>
+          <span class="skill-tag">ELK Stack</span>
+        </div>
+      </div>
+      <div class="skills-cat fade-in fade-in-delay-2">
+        <div class="skills-cat-label">Cybersecurity Skills</div>
+        <div class="skills-tags">
+          <span class="skill-tag green">Penetration Testing</span>
+          <span class="skill-tag green">Incident Response</span>
+          <span class="skill-tag green">Web Application Security</span>
+          <span class="skill-tag green">Vulnerability Management</span>
+          <span class="skill-tag green">Threat Detection</span>
+          <span class="skill-tag green">Malware Analysis</span>
+          <span class="skill-tag green">SIEM Operations</span>
+          <span class="skill-tag green">Cryptography</span>
+          <span class="skill-tag green">Endpoint Security</span>
+          <span class="skill-tag green">Security Monitoring</span>
+          <span class="skill-tag green">Digital Forensics</span>
+        </div>
+      </div>
+      <div class="skills-cat fade-in fade-in-delay-1">
+        <div class="skills-cat-label">Technical Knowledge</div>
+        <div class="skills-tags">
+          <span class="skill-tag">Firewalls &amp; VPNs</span>
+          <span class="skill-tag">IDS / IPS</span>
+          <span class="skill-tag">Network Architecture</span>
+          <span class="skill-tag">Linux Administration</span>
+          <span class="skill-tag">Web Development</span>
+          <span class="skill-tag">Machine Learning</span>
+          <span class="skill-tag">Artificial Intelligence</span>
+          <span class="skill-tag">Database Systems</span>
+          <span class="skill-tag">Airport Security Systems</span>
+          <span class="skill-tag">Biometric &amp; CCTV Systems</span>
+        </div>
+      </div>
+      <div class="skills-cat fade-in fade-in-delay-2">
+        <div class="skills-cat-label">Soft Skills</div>
+        <div class="skills-tags">
+          <span class="skill-tag">Leadership</span>
+          <span class="skill-tag">Communication</span>
+          <span class="skill-tag">Team Coordination</span>
+          <span class="skill-tag">Adaptability</span>
+          <span class="skill-tag">Patience &amp; Mentoring</span>
+          <span class="skill-tag">Analytical Thinking</span>
+          <span class="skill-tag">Continuous Learning</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">03 — Experience</div>
+      <h2 class="section-title">Professional <span>Journey</span></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-top">
+          <div>
+            <div class="timeline-title">Head of Cybersecurity</div>
+            <div class="timeline-org">Google Developer Groups on Camps</div>
+          </div>
+          <div class="timeline-date">Jun 2026 — Present</div>
+        </div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Spearheaded the cybersecurity track across 3+ national camps, orchestrating a comprehensive learning experience for over 150 participants.</li>
+            <li>Mentored 50+ trainees toward industry-recognized certifications including CompTIA Security+, achieving an 80%+ certification pass rate.</li>
+            <li>Designed and delivered 5+ structured virtual courses spanning cybersecurity best practices, secure coding, and ethical hacking.</li>
+            <li>Supervised and coordinated a team of 5–8 instructors, enforcing consistent, high-quality pedagogical standards across all sessions.</li>
+          </ul>
+          <span class="timeline-badge">🏆 Leadership Role · 150+ Participants</span>
+        </div>
+      </div>
+
+      <div class="timeline-item fade-in fade-in-delay-1">
+        <div class="timeline-dot"></div>
+        <div class="timeline-top">
+          <div>
+            <div class="timeline-title">Cybersecurity Instructor</div>
+            <div class="timeline-org">Debug Programming Academy</div>
+          </div>
+          <div class="timeline-date">Oct 2025 — Present</div>
+        </div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Delivered engaging cybersecurity training sessions covering network security, digital forensics, and ethical hacking methodologies.</li>
+            <li>Created hands-on labs and real-world attack/defense simulations that bridge theory and practical skill development.</li>
+            <li>Cultivated a collaborative learning environment that equips students with a solid foundation for certification exams and industry roles.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item fade-in fade-in-delay-2">
+        <div class="timeline-dot"></div>
+        <div class="timeline-top">
+          <div>
+            <div class="timeline-title">Network Security Trainee</div>
+            <div class="timeline-org">National Telecommunication Institute (NTI)</div>
+          </div>
+          <div class="timeline-date">Jul 2025 — Aug 2025</div>
+        </div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Completed a 120-hour intensive program (90 technical + 30 soft-skill hours) focused on network security fundamentals and advanced defensive techniques.</li>
+            <li>Gained practical expertise in firewall configuration, VPN deployment, IDS/IPS implementation, and secure network architecture design.</li>
+            <li>Demonstrated outstanding technical mastery, achieving a <strong style="color:var(--accent)">final score of 98%</strong> — top of cohort.</li>
+          </ul>
+          <span class="timeline-badge">🥇 98% Final Score · Top of Cohort</span>
+        </div>
+      </div>
+
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-top">
+          <div>
+            <div class="timeline-title">Cybersecurity Instructor</div>
+            <div class="timeline-org">Google Developer Groups on Camps</div>
+          </div>
+          <div class="timeline-date">Nov 2024 — Aug 2025</div>
+        </div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Delivered online cybersecurity workshops covering encryption, network security, vulnerability assessment, and incident response.</li>
+            <li>Mentored remote participants in preparation for CompTIA Security+ and related certifications.</li>
+            <li>Designed interactive virtual courses on ethical hacking and secure coding that consistently earned high engagement scores.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item fade-in fade-in-delay-1">
+        <div class="timeline-dot"></div>
+        <div class="timeline-top">
+          <div>
+            <div class="timeline-title">Information Technology Specialist (Intern)</div>
+            <div class="timeline-org">Hurghada International Airport</div>
+          </div>
+          <div class="timeline-date">Sept 2024 — Oct 2024</div>
+        </div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Completed a 90-hour internship spanning IT operations and critical infrastructure security at an international aviation hub.</li>
+            <li>Worked with enterprise networking equipment (switches, routers, storage), domain controllers, antivirus systems, and biometric devices.</li>
+            <li>Gained hands-on experience with airport-grade security systems: X-ray scanners, biometric gates, CCTV, access control, fire alarms, and VHF communications.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">04 — Education</div>
+      <h2 class="section-title">Academic <span>Foundation</span></h2>
+    </div>
+    <div class="edu-card fade-in">
+      <div class="edu-icon">🎓</div>
+      <div>
+        <div class="edu-title">The Egyptian E-Learning University</div>
+        <div class="edu-degree">Bachelor's Degree — Information Technology</div>
+        <div class="edu-date">Sept 2022 — Present (In Progress)</div>
+        <div class="edu-desc">Pursuing a comprehensive IT education with a self-directed specialization in cybersecurity, covering core computer science fundamentals, network engineering, database systems, and software development. The university's e-learning model has sharpened self-discipline, independent research skills, and the ability to master complex subjects through continuous, structured self-study — qualities that directly fuel my professional growth as a security practitioner and educator.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">05 — Services</div>
+      <h2 class="section-title">What I <span>Deliver</span></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <span class="service-icon">🔍</span>
+        <div class="service-title">Penetration Testing</div>
+        <div class="service-desc">Comprehensive black-box, grey-box, and white-box assessments of web applications, networks, and systems — using industry-standard tools and methodologies to uncover vulnerabilities before adversaries do.</div>
+      </div>
+      <div class="service-card fade-in fade-in-delay-1">
+        <span class="service-icon">🛡️</span>
+        <div class="service-title">Vulnerability Assessment</div>
+        <div class="service-desc">Systematic identification, classification, and risk-prioritized reporting of security weaknesses in your infrastructure — complete with actionable remediation roadmaps tailored to your environment.</div>
+      </div>
+      <div class="service-card fade-in fade-in-delay-2">
+        <span class="service-icon">🚨</span>
+        <div class="service-title">Incident Response Consulting</div>
+        <div class="service-desc">Rapid triage, containment, eradication, and post-incident analysis for security breaches. I help organizations minimize damage, restore operations, and build stronger defenses after an attack.</div>
+      </div>
+      <div class="service-card fade-in">
+        <span class="service-icon">🌐</span>
+        <div class="service-title">Network Security Analysis</div>
+        <div class="service-desc">Design review and hardening of network architectures including firewalls, VPNs, IDS/IPS configurations, and traffic monitoring — drawing on certified experience with enterprise-grade systems.</div>
+      </div>
+      <div class="service-card fade-in fade-in-delay-1">
+        <span class="service-icon">🎓</span>
+        <div class="service-title">Cybersecurity Training</div>
+        <div class="service-desc">Custom-designed training programs, workshops, and hands-on labs for teams and individuals — from Security+ exam prep to advanced ethical hacking tracks. Proven with 150+ mentored trainees.</div>
+      </div>
+      <div class="service-card fade-in fade-in-delay-2">
+        <span class="service-icon">🧠</span>
+        <div class="service-title">Security Awareness Consulting</div>
+        <div class="service-desc">Human-layer security programs that transform your workforce from a vulnerability into a defensive asset — covering phishing simulation, social engineering awareness, and security policy implementation.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">06 — Certifications</div>
+      <h2 class="section-title">Credentials &amp; <span>Recognition</span></h2>
+    </div>
+    <div class="certs-grid">
+
+      <div class="cert-card fade-in">
+        <div class="cert-num">01</div>
+        <div>
+          <div class="cert-name">Cisco CCNA</div>
+          <div class="cert-issuer">Cisco Networking Academy</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in fade-in-delay-1">
+        <div class="cert-num">02</div>
+        <div>
+          <div class="cert-name">NDG Linux Essentials</div>
+          <div class="cert-issuer">Cisco Academy</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in fade-in-delay-2">
+        <div class="cert-num">03</div>
+        <div>
+          <div class="cert-name">SANS SEC401 — Security Essentials</div>
+          <div class="cert-issuer">SANS Institute</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-num">04</div>
+        <div>
+          <div class="cert-name">CompTIA Security+ (SY0-601)</div>
+          <div class="cert-issuer">Netriders Academy</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in fade-in-delay-1">
+        <div class="cert-num">05</div>
+        <div>
+          <div class="cert-name">ECIR — Incident Response</div>
+          <div class="cert-issuer">Netriders Academy</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in fade-in-delay-2">
+        <div class="cert-num">06</div>
+        <div>
+          <div class="cert-name">CEH — Certified Ethical Hacker</div>
+          <div class="cert-issuer">Self-Study / EC-Council Curriculum</div>
+          <div class="cert-year">2025</div>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-num">07</div>
+        <div>
+          <div class="cert-name">Red Teaming Diploma</div>
+          <div class="cert-issuer">Red Nexus Academy (EJPT · OSCP · EWAPT · Linux+ · DeepWeb OSINT)</div>
+          <div class="cert-year">2025</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">07 — Contact</div>
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="fade-in">
+        <h3>Available for Projects &amp; Opportunities</h3>
+        <p>Whether you're looking for a cybersecurity consultant, a trainer for your team, or a penetration tester to stress-test your defenses — I'd love to hear from you. I'm currently open to freelance engagements and full-time opportunities.</p>
+        <div class="contact-items">
+          <a class="contact-item" href="mailto:j0onathan.mores@gmail.com">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-info">
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">j0onathan.mores@gmail.com</div>
+            </div>
+          </a>
+          <a class="contact-item" href="tel:+201201382477">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-info">
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-value">+20 120 138 2477</div>
+            </div>
+          </a>
+          <a class="contact-item" href="https://linkedin.com/in/jonathan-atef" target="_blank" rel="noopener">
+            <div class="contact-item-icon">💼</div>
+            <div class="contact-item-info">
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-value">linkedin.com/in/jonathan-atef</div>
+            </div>
+          </a>
+          <a class="contact-item" href="#">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-info">
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-value">Hurghada, Red Sea, Egypt</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form fade-in fade-in-delay-1">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input class="form-input" type="text" placeholder="John">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input class="form-input" type="text" placeholder="Doe">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" placeholder="you@company.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <input class="form-input" type="text" placeholder="Penetration Test / Training / Consulting...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Tell me about your project or requirements..."></textarea>
+        </div>
+        <button class="btn-submit">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Jonathan Atef</div>
+  <div class="footer-copy">© 2026 — Cybersecurity Specialist &amp; Instructor</div>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+
+    
+</body>
+</html>
